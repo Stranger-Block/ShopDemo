@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Project Path="ShopDemo.Application/ShopDemo.Application.csproj" />
+  <Project Path="ShopDemo.Domain/ShopDemo.Domain.csproj" />
+  <Project Path="ShopDemo.Infrastructure/ShopDemo.Infrastructure.csproj" />
+  <Project Path="ShopDemo.WebAPI/ShopDemo.WebAPI.csproj" />
+</Solution>
